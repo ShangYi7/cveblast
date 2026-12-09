@@ -1,0 +1,12 @@
+{
+  "panelText": "Greedy Set Cover (heuristic approximation, not guaranteed globally optimal).\nPath-cut simulation only; this does not prove an upgrade fixes vulnerabilities. Rescan a new lockfile to verify. Truncated results cover enumerated paths only.\nSimulate Top 2\ntar@4.4.13\nCut direct path\nNo verified version target (requires rescan)\nCuts 31 chains · 31 CVEs (36%)\naxios@0.21.0\nCut direct path\nNo verified version target (requires rescan)\nCuts 25 chains · 25 CVEs (29%)\nexpress@4.17.1\nCut direct path\nNo verified version target (requires rescan)\nCuts 21 chains · 15 CVEs (24%)",
+  "labels": [
+    "Include tar in path-cut simulation",
+    "Include axios in path-cut simulation",
+    "Include express in path-cut simulation"
+  ],
+  "viewport": {
+    "width": 1209,
+    "height": 832
+  }
+}

@@ -1,0 +1,68 @@
+:root {
+  /* Surfaces (Linen Editorial Paper Tiers) */
+  --cb-ground: #f6f5f1;
+  --cb-surface: #fcfbf8;
+  --cb-sunken: #eceae3;
+  --cb-hover: #f1efe9;
+  --cb-active: #e5e2d9;
+
+  /* Borders & Blueprint Hairlines */
+  --cb-border: #ddd9cf;
+  --cb-rule: #eae7df;
+  --cb-control: #c4c0b5;
+  --cb-column-rule: #e4e1d8;
+
+  /* Ink Tiers */
+  --cb-ink: #15171a;
+  --cb-ink-secondary: #484c52;
+  --cb-ink-faint: #686d75;
+
+  /* Primary Action (Restrained Graphite) */
+  --cb-action-bg: #15171a;
+  --cb-action-ink: #fcfbf8;
+  --cb-action-hover: #2a2e34;
+
+  /* Semantic Signal Palette (Data & Status Only) */
+  --cb-blue: #0f4c81;
+  --cb-blue-soft: #e5eff8;
+  --cb-blue-ink: #0a3459;
+
+  --cb-red: #c2302a;
+  --cb-red-soft: #fceae9;
+  --cb-red-ink: #7f1b17;
+
+  --cb-amber: #b86b11;
+  --cb-amber-soft: #fbf1e1;
+  --cb-amber-ink: #744106;
+
+  --cb-green: #1c6b4a;
+  --cb-green-soft: #e4f3ec;
+  --cb-green-ink: #0e422c;
+
+  --cb-slate: #5b6b7c;
+  --cb-slate-soft: #eceff2;
+  --cb-edge-safe: #7a7e86;
+
+  /* Elevation (Floating Dialogs / Popovers / Tooltips Only) */
+  --cb-shadow-float: 0 10px 28px rgba(21, 23, 26, 0.09), 0 1px 3px rgba(21, 23, 26, 0.06);
+
+  /* Radii */
+  --cb-radius-sm: 4px;
+  --cb-radius-md: 6px;
+  --cb-radius-lg: 8px;
+
+  /* Typography (Zero external font network requests; uses installed local faces with refined system fallbacks) */
+  --cb-font-sans: 'Plus Jakarta Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  --cb-font-mono: 'JetBrains Mono', 'Cascadia Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --cb-fs-kpi: 22px;
+  --cb-fs-title: 16px;
+  --cb-fs-section: 13.5px;
+  --cb-fs-body: 13px;
+  --cb-fs-meta: 11.5px;
+
+  /* Workbench Dimensions */
+  --cb-topbar-h: 48px;
+  --cb-left-w: 344px;
+  --cb-right-w: 392px;
+}

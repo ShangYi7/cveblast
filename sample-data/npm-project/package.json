@@ -1,0 +1,1 @@
+{"name":"cveblast-historical-sample","version":"1.0.0","private":true,"description":"僅供離線依賴分析，不執行歷史套件","dependencies":{"express":"4.17.1","axios":"0.21.0","jsonwebtoken":"8.5.1","postcss":"7.0.32","tar":"4.4.13"}}

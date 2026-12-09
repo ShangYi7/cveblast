@@ -1,0 +1,41 @@
+{
+  "name": "cveblast",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "tsx server/http.ts",
+    "start": "node --import tsx server/start.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "build": "tsc --noEmit && vite build",
+    "test": "tsx --test tests/*.test.ts",
+    "demo:fetch": "tsx scripts/fetch-demo.ts --confirm-live-osv",
+    "demo:build": "tsx scripts/build-demo.ts",
+    "mcp": "tsx server/mcp.ts",
+    "verify:mcp": "tsx scripts/verify-mcp.ts",
+    "verify:browser": "tsx scripts/verify-browser.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.2",
+    "@relate/relate": "1.6.0",
+    "@relate/relate-wasm": "1.6.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.48.1",
+    "vite": "^7.2.2"
+  }
+}

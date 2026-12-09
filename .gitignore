@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.verification/
+*.log
+sample-data/npm-project/node_modules/
+data/scans/

@@ -1,0 +1,423 @@
+{
+  "generatedAt": "2026-12-09T06:08:08.847Z",
+  "command": "npm install --package-lock-only --ignore-scripts --lockfile-version=3 --audit=false",
+  "npm": "11.5.2",
+  "lockfileSha256": "6fe8dbfdf8b559c506a25dfba1c1bbfa81ea2968186326ef7a3d1edbc0b27a6b",
+  "sources": [
+    {
+      "url": "https://api.osv.dev/v1/querybatch",
+      "sha256": "b81615a61d794c578bd1ff51a6202f59bb20d95a7e338b42cbb921256869187f",
+      "file": "osv-raw/000.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-3g43-6gmg-66jw",
+      "sha256": "d78c42b211a93c4a9e7ec536d596dd5df542a5bc4cd5c50378ad76ae50f2c71a",
+      "file": "osv-raw/001.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-3p68-rc4w-qgx5",
+      "sha256": "a408c7cebef79767081895f47259a792c3204ff13df600e4bb2d722ef239658e",
+      "file": "osv-raw/002.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-43fc-jf86-j433",
+      "sha256": "2affc1124fd4a6e1bc009ee44e10ea11f89a111c2d4096e1b0748e8600598300",
+      "file": "osv-raw/003.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-4w2v-q235-vp99",
+      "sha256": "bed6d685366a59e0a50710079c95a5580ec7ae41fcb8826e0bddcb739df9321f",
+      "file": "osv-raw/004.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-5c9x-8gcm-mpgx",
+      "sha256": "f205fa09aa6e339069f6d288d2a96ff2e779a158823e2478c447ab9a0f8aae49",
+      "file": "osv-raw/005.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-62hf-57xw-28j9",
+      "sha256": "ab5ffe4ebdc9cbc1eb3874531df551f42de30b88c74000c3b6613216626d3395",
+      "file": "osv-raw/006.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-6chq-wfr3-2hj9",
+      "sha256": "f6b8960eedc584d4f2e88130486608a3c6116ccd415962333194cb046516957a",
+      "file": "osv-raw/007.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-7q8q-rj6j-mhjq",
+      "sha256": "08e43b468724928023ea62701d73a17f10167cdd0623053300761d728c8c30b4",
+      "file": "osv-raw/008.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-898c-q2cr-xwhg",
+      "sha256": "5eab93280d32d28003fd4a3c5af3395f495941c1fe544469a8f91998cabf67f3",
+      "file": "osv-raw/009.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-cph5-m8f7-6c5x",
+      "sha256": "1cea81264a310940437872c3d324ae11ac7bc38e57c4719fd167ff76ad409d28",
+      "file": "osv-raw/010.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-fvcv-3m26-pcqx",
+      "sha256": "5213ce56809a34227c99cc51ad21b9577b5f01634cdbfa330a889ba5ebbac991",
+      "file": "osv-raw/011.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-hfxv-24rg-xrqf",
+      "sha256": "041c183c616280957bcb6a1781dd7ce6da3a720dfb56951461198c5521aea233",
+      "file": "osv-raw/012.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-j5f8-grm9-p9fc",
+      "sha256": "3cfaa491b385b454b651d5ce28c126878c50456f68e3b43bb78d0b1a547a378b",
+      "file": "osv-raw/013.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-jr5f-v2jv-69x6",
+      "sha256": "f1e03ad63b1ef203aec19dff59b6063c9bba3a1ffeb8f22b9137ce061c237980",
+      "file": "osv-raw/014.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-m7pr-hjqh-92cm",
+      "sha256": "091449b7ef8b55277fbb8466ddafda9406c8ae575e0d466c52aba8f53d94df87",
+      "file": "osv-raw/015.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-mmx7-hfxf-jppx",
+      "sha256": "ba536d909af5a589d8302393b730495fbb690df59563c54f6716b458bed1d743",
+      "file": "osv-raw/016.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-p92q-9vqr-4j8v",
+      "sha256": "90ee935c89a9a663b3ed3ebc68d70a35b015f174744f7fd36fa92c3b76897849",
+      "file": "osv-raw/017.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-pf86-5x62-jrwf",
+      "sha256": "5954e9410d28a64159a3a5298fca6f13d708efba1624a4d411f5fbc10a289c7a",
+      "file": "osv-raw/018.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-pjwm-pj3p-43mv",
+      "sha256": "1a53aaa351de9d010560b5fc92752277053465c27ca86e8f64f3779902e03003",
+      "file": "osv-raw/019.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-pmwg-cvhr-8vh7",
+      "sha256": "f5a1f13a0152df517379f4047285a9cca84b2a3205b8f2101a9402a547ce8f79",
+      "file": "osv-raw/020.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-vf2m-468p-8v99",
+      "sha256": "871113fdbe451afb005ee658c1fe9b26179f4baff43403ffed0c68bd192df233",
+      "file": "osv-raw/021.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-w9j2-pvgh-6h63",
+      "sha256": "e660934306432cfaa1d8194af345fb52bd4e00a890c7d7d59adc00b88493dce2",
+      "file": "osv-raw/022.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-wf5p-g6vw-rhxx",
+      "sha256": "321da1b5d1e5755c641bb8e1fce56bb7e9e8487f0b7652c30acb469474244bb3",
+      "file": "osv-raw/023.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-xhjh-pmcv-23jw",
+      "sha256": "19750f5f303f458bd8f6bc44b6ea8bb71ca234b5768dd2f989d14845b142b789",
+      "file": "osv-raw/024.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-xx6v-rp6x-q39c",
+      "sha256": "924e4f111f8d1aa55a6df483e54f11fc40484d2e752da5eb529cd07abaa5e9c2",
+      "file": "osv-raw/025.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-27r3-jxmh-p828",
+      "sha256": "12213353749ad6171828aa4d08b54a4384afbbf54ac34d2abf603fcbcf3f7d00",
+      "file": "osv-raw/026.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-qwcr-r2fm-qrc7",
+      "sha256": "5de979e8a1c36909307bf714503d4abb0cb5ce96a37c34febe2c2df9390b0aaa",
+      "file": "osv-raw/027.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-v422-hmwv-36x6",
+      "sha256": "8a938f77fad9c9f1abde722911a3bfff762ce4fbe35a250fffa549a60ca54d4e",
+      "file": "osv-raw/028.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-pxg6-pf52-xh8x",
+      "sha256": "21956040f31706c0ddffd383795692ce25779ff9d5e2d52460838327dc4dc737",
+      "file": "osv-raw/029.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-qw6h-vgh9-j6wx",
+      "sha256": "4275bf6bdc2d5796874d7e5bcd03afa011e9f8d127fe17902660b3a6c4f51bbc",
+      "file": "osv-raw/030.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-rv95-896h-c2vc",
+      "sha256": "57352a912f751d98dc80d6eb32ea4ea7bebf697e5fa0287255e67a4bf4e714c7",
+      "file": "osv-raw/031.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-8cf7-32gw-wr33",
+      "sha256": "e72bb9b159a435c4cd9d8e9a1bebdd913a8967a8c94d348d1f259a96ca96eecc",
+      "file": "osv-raw/032.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-hjrf-2m68-5959",
+      "sha256": "9531358077ac5b8350ff99a5b9030552934bf7289176c1d5cf252eadabdf19d0",
+      "file": "osv-raw/033.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-qwph-4952-7xr6",
+      "sha256": "e61e8840ef1ff71c2fa1c43c0c0f8386722339db1313337299d7ad2c4a429d93",
+      "file": "osv-raw/034.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-37ch-88jc-xwx2",
+      "sha256": "4896d1417f8de10ded756b07e95ddf75e1ae1a4815c4b4c685fcd08e704ae014",
+      "file": "osv-raw/035.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-9wv6-86v2-598j",
+      "sha256": "d2bc8bf95d32343fb5c390d16f6a3fe450ea587c079fb1ea0e334b25b2e9241c",
+      "file": "osv-raw/036.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-rhx6-c78j-4q9w",
+      "sha256": "89943bbe36b8de1eb47879b7fceec02b49ea299a0284f38ec293a631d622b17e",
+      "file": "osv-raw/037.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-566m-qj78-rww5",
+      "sha256": "bf3e1b155eaac659013d609233460f6b84ed4f248a0de0e19516b7e641393c4f",
+      "file": "osv-raw/038.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-6g55-p6wh-862q",
+      "sha256": "0193bdec650797b4b1c5ef4f5a9f45d62033afac19d1977be3bd4e67f1e03e74",
+      "file": "osv-raw/039.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-7fh5-64p2-3v2j",
+      "sha256": "09d756c7c472db5a4cf4782edda7ae49da3578fd8d95217ae01dcccffb2c5bbf",
+      "file": "osv-raw/040.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-fxqj-rqcc-2cmp",
+      "sha256": "765bfd4ac230029de608e7fa57f7b7dfba7ab6c97502ae3889cbba9d481f4191",
+      "file": "osv-raw/041.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-hwj9-h5mp-3pm3",
+      "sha256": "cc11c6d839d4e65d0d4435927927fff4157f60b04139e62fb51208fa4e2c8f93",
+      "file": "osv-raw/042.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-qx2v-qp2m-jg93",
+      "sha256": "cca7f02ac53b4c65aae3dd6a902cbdf905c027d9698a9fa7a63281d1a18fda10",
+      "file": "osv-raw/043.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-r28c-9q8g-f849",
+      "sha256": "0ec15d2a65be096f1f66274a54d64f0a9c85eb334897c5ce7f0d3691d73eabb4",
+      "file": "osv-raw/044.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-4mjr-xmp4-gh2g",
+      "sha256": "249f9b09b0f73ba38c03d0b02f79449e6547e65151b1f305d630eb9fddd56079",
+      "file": "osv-raw/045.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-6pq8-jhm2-2vcw",
+      "sha256": "edd87aa7e6b1934e8680b867731405bf157e7ec703afe00315ada8be66f0095f",
+      "file": "osv-raw/046.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-6rw7-vpxm-498p",
+      "sha256": "66dae225b537a08afc34ce53e534152d3d5e79256507a1906b6a509e26e893e3",
+      "file": "osv-raw/047.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-hrpp-h998-j3pp",
+      "sha256": "25c11f14bafc23d58b34b578d7a2c7d13b7ced14c7c6fdd516af6943faad318d",
+      "file": "osv-raw/048.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-w7fw-mjwx-w883",
+      "sha256": "1f048c18fcbc3f963a09776bddf467125118f6ee4e299c2f72f0516d0079b940",
+      "file": "osv-raw/049.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-m6fv-jmcg-4jfg",
+      "sha256": "91bb63e0f60fd00c7fd5ad4c7bb9c3faaed222a47850d44a39452f1c841dc227",
+      "file": "osv-raw/050.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-cm22-4g7w-348p",
+      "sha256": "9f71105197ddb4096b3c597da43290b1717ccfe0910fda17760c05c3a2269631",
+      "file": "osv-raw/051.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-23hp-3jrh-7fpw",
+      "sha256": "842fd880818c18281fdcea58bb077dbc7f35cc567e2c51445e66bceab4f8c82a",
+      "file": "osv-raw/052.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-343g-5v7x-x325",
+      "sha256": "d7895033544793947aed4523e8622098df794c0d0b6e1e49cce4724db04f5505",
+      "file": "osv-raw/053.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-34x7-hfp2-rc4v",
+      "sha256": "82e74f632d4b6781c2204b8e52dd9f3312f3e6c928baa26927ab3362994fd260",
+      "file": "osv-raw/054.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-3jfq-g458-7qm9",
+      "sha256": "c2014c5433b34841f1edb7ac5274e8200353d056e2f9ff7e80f364f39ac47c6e",
+      "file": "osv-raw/055.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-5955-9wpr-37jh",
+      "sha256": "2f15383b7511fa58c2a40c35cd12f11eb45bfeca7349f0c5e9ec76e9086f4c11",
+      "file": "osv-raw/056.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-5qxq-cgm8-6j7r",
+      "sha256": "b1b64b0c5837434d76b459264a03b453ded05d7f68db6e04e3591053c061dc51",
+      "file": "osv-raw/057.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-7c32-79xj-j3jp",
+      "sha256": "b02935ba4e31e29137149249bd9657772d0692763f8268ce43b31dcaf6443162",
+      "file": "osv-raw/058.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-83g3-92jg-28cx",
+      "sha256": "dd084e4544b29afff0f836b6805fbd79d35fe6bb5025999467c8fef2b949b1d4",
+      "file": "osv-raw/059.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-8qq5-rm4j-mr97",
+      "sha256": "05da0e82460c3d84c280f391dca930f16c6788d2a607a21201f427684f404647",
+      "file": "osv-raw/060.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-8x88-c5mf-7j5w",
+      "sha256": "5576e43d811ef17db27ab73f3616229820ce671076733ea9b3d0bf6fcd085fb5",
+      "file": "osv-raw/061.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-9239-v992-p74f",
+      "sha256": "6f4c1b257daf1c68c3595c9a9f4c4080f4e0e3edee209aa9f05e63833a7d832c",
+      "file": "osv-raw/062.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-9hmx-4f52-v64x",
+      "sha256": "b3ea91e82fcb1f0658db5cc3478c0228ec95f90f13ec387bc17dfe95b136c6a1",
+      "file": "osv-raw/063.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-9ppj-qmqm-q256",
+      "sha256": "7d8a258823c380a12d82570bcbcd81b986fb48273fae000e23300f2f425c5798",
+      "file": "osv-raw/064.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-9r2w-394v-53qc",
+      "sha256": "cfa6b46e1a509c89667d7360ca6b32ee7dd5b75811d8cad10dbe58a6797509b3",
+      "file": "osv-raw/065.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-f5x3-32g6-xq36",
+      "sha256": "fe0afb8f3dc817890a70603b602d1386ad33943d4dfc9050f27a587630d986c4",
+      "file": "osv-raw/066.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-ffhw-4r4q-5cwv",
+      "sha256": "220de97592406c862f82896ba563234cdf15ec6a0810d314dd43146d721ed44e",
+      "file": "osv-raw/067.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-gvrf-jx37-rjv5",
+      "sha256": "879771ef678231d338a77b5fdfcb7e78260613cb162b701cc29a8b2457d8822f",
+      "file": "osv-raw/068.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-gvwx-54wh-qm9j",
+      "sha256": "472565773a7da8a9659edc534336cd4451a8ac8cb9f6a8c45f7eaa85d9e129c6",
+      "file": "osv-raw/069.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-hqgx-p3r3-2cfg",
+      "sha256": "41049491fcb0996db0a927a13a3ca4683901a6baa7c11068c460d5e8920accbd",
+      "file": "osv-raw/070.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-mhqm-9wj8-w7r4",
+      "sha256": "9b8e013e7c471ce32dfb6ce42d21def4c97bdfe069ff0e93a437c867bc8d185f",
+      "file": "osv-raw/071.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-mpg7-vg3p-wc3m",
+      "sha256": "c09498ec9ae548f91f136d8ff8e31d92b25c6e721b5d42b6fc0f7a2a54c27ce8",
+      "file": "osv-raw/072.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-qffp-2rhf-9h96",
+      "sha256": "466bfabbe3cc648ec76329139e2cfba516a15b1a3aec5f4d7201f7da71e6eab5",
+      "file": "osv-raw/073.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-qq89-hq3f-393p",
+      "sha256": "ff3c559adc9931306ba27f6e7710b4e795e77756ce681d0a529439d0c5411983",
+      "file": "osv-raw/074.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-qv2w-fc3h-pm27",
+      "sha256": "24cfc070514701dfab62f502379d8403a2dc0f7debfc88feb0e023ce283defd5",
+      "file": "osv-raw/075.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-r292-9mhp-454m",
+      "sha256": "b07d5d6b1236c060bbb932c1860c378a106aba5e3d1424499a20c570f3fa21c5",
+      "file": "osv-raw/076.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-r628-mhmh-qjhw",
+      "sha256": "091a36bdda8e3a808417b36a325ab33b7fbda524ad05963f283c919735767b1d",
+      "file": "osv-raw/077.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-r6q2-hw4h-h46w",
+      "sha256": "c3ab7d441a129df89b7bacfa70bcb99763c3fb0e66abbc4e467773077a2494cf",
+      "file": "osv-raw/078.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-vmf3-w455-68vh",
+      "sha256": "c7361f4c2209fdcf784aeb2fcd82545993c1bb9780fc6e1a60493ff3190bc6b8",
+      "file": "osv-raw/079.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-w8wr-v893-vjvp",
+      "sha256": "c676d94d9be29c2fe28d9d2facc60fcf3e122c7c88b552011a111a77b4eeee7b",
+      "file": "osv-raw/080.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-wpwg-r92p-fjjh",
+      "sha256": "97f1ed638457d7d0a6c77285eae53d1085d7ddad4b63e20d8293b3cbc17b9c5b",
+      "file": "osv-raw/081.json"
+    },
+    {
+      "url": "https://api.osv.dev/v1/vulns/GHSA-xm6h-2993-3ch9",
+      "sha256": "5566c385322be83da7c10d91b42565461a4291e1e1de3b4728750aa282b26688",
+      "file": "osv-raw/082.json"
+    }
+  ]
+}

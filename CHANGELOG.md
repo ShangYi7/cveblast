@@ -1,0 +1,264 @@
+# Changelog
+
+## 更新日期: 2026-12-09
+### 參賽文件提供公開專案網址，公開歷史不再包含本機路徑
+- **現象與目標**：參賽文件原本使用專案網址佔位符，舊提交仍含本機使用者路徑，直接推送會一併公開舊內容。
+- **技術細節**：以目前已驗證的程式與資產建立不含父提交的公開快照，原始歷史另存本機備份分支且不推送；填入 README、繁中說明、Devpost、展示腳本與既有驗證文件的公開網址，保留影片網址佔位符。
+- **驗證範圍**：發布前掃描公開快照全部可達提交與追蹤檔，逐項檢查 OSV 示範文字命中；檢查文件 diff、相對連結及程式／資產 blob 與原基底一致。這是文件與公開歷史整理，未重跑程式測試或瀏覽器驗收，版號不變。
+- **修改檔案**：
+  - `CHANGELOG.md`
+  - `README.md`
+  - `docs/README.zh-TW.md`
+  - `docs/devpost-submission.md`
+  - `docs/demo-script.md`
+  - `docs/final-verification.md`
+
+### 拒絕惡意安裝深路徑、修正英文聲明並統一正式啟動與交件文件
+- **現象與目標**：非 npm 安裝格式或過深路徑可反覆觸發向上解析，大量依賴及邊數原本無法即時中止；英文 Min Fix／Simulate 仍顯示中文聲明，正式啟動依賴平台限定的環境變數寫法。
+- **技術細節**：`shared/parser.ts` 驗證 npm 安裝位置，限制 64 層 node_modules、每套件跨四種依賴欄位合計 1,000 個相異名稱，建圖第 20,001 條邊立即丟出 TOO_MANY_EDGES；新增獨立子程序 5 秒硬上限的惡意路徑與正常邊界測試。
+- **UI／翻譯**：共用分析回傳英文免責聲明，兩頁籤以既有 i18n 字典呈現英文／繁中版本；七個 MCP 工具 description 改為專業英文。
+- **設定／文件**：新增 `server/start.ts`，先設定 NODE_ENV=production 再動態載入伺服器；`npm start` 為跨平台正式入口。原繁中說明移到 docs 並修正連結，落盤英文 README、Devpost、展示腳本與兩張指定素材，保留既有拓樸圖與網址佔位符，統一 `relate telemetry off` 並移除文件中的使用者本機 Python 路徑。
+- **驗證**：npm ci、typecheck、lint、build 通過；18/18 測試通過（新增 5 項），惡意 901 片段（1,801 字元）路徑 8.154 毫秒、65 層路徑 2.454 毫秒內拒絕。npm start 回應 HTTP 200 與正式 CSP，真實瀏覽器兩語系兩頁籤驗證與四張截圖已保存，只關閉本次服務並確認 8787 釋放；詳細邊界見 `docs/final-verification.md`。本次未發布，版號維持 0.1.0。
+- **修改檔案**：
+  - `CHANGELOG.md`
+  - `README.md`
+  - `docs/README.zh-TW.md`
+  - `docs/assets/cveblast-architecture.png`
+  - `docs/assets/cveblast-devpost-cover.png`
+  - `docs/demo-script.md`
+  - `docs/devpost-submission.md`
+  - `docs/evidence/final-en-min-fix.json`
+  - `docs/evidence/final-en-min-fix.png`
+  - `docs/evidence/final-en-simulate.json`
+  - `docs/evidence/final-en-simulate.png`
+  - `docs/evidence/final-production.json`
+  - `docs/evidence/final-zh-min-fix.json`
+  - `docs/evidence/final-zh-min-fix.png`
+  - `docs/evidence/final-zh-simulate.json`
+  - `docs/evidence/final-zh-simulate.png`
+  - `docs/final-verification.md`
+  - `docs/verification.md`
+  - `package.json`
+  - `server/mcp.ts`
+  - `server/start.ts`
+  - `shared/analysis.ts`
+  - `shared/parser.ts`
+  - `src/components/insights/tabs/MinimalFixTab.tsx`
+  - `src/components/insights/tabs/SimulateFixTab.tsx`
+  - `src/i18n/en.ts`
+  - `src/i18n/zh-TW.ts`
+  - `tests/parser-limits.test.ts`
+
+### 實作零毛線球左至右分層貝茲拓樸工作台並修正 1280x720 可讀性與零外連
+- **現象與目標**：原先 `src/App.tsx` 僅有最小佔位頁，且在 1280×720 視窗下 81 組漏洞垂直延伸會導致畫布被迫縮放至 25% 難以辨識文字；同時離線驗證需確保前端 0 外部字型與 CDN 請求。
+- **技術細節**：以 React + TypeScript 與純 CSS `--cb-*` Design Tokens（零額外前端套件、全本機系統字型堆疊）打造「Editorial Security Blueprint」三欄 100dvh 工作台，全面對齊 `shared/contracts.ts` 與 `src/services/graphClient.ts`。
+- **技術細節**：於 `src/components/topology/layeredDagLayout.ts` 實作零毛線球左至右分層 DAG 佈局（`ROOT -> L1 -> L2 -> [L3/L4+] -> [UNREACHABLE] -> CVEs`、風險重力置頂、兩輪 Barycenter 減交叉、循環回邊破環、Vulnerable Spine 安全套件與 CVE 分群折疊膠囊）；搭配 `useCanvasViewport.ts` 可讀優先 Fit 策略（1280×720 提升至 77%、1440×900 為 79%）與 SVG (<= 260 節點) / High-DPI Canvas (> 260 節點) 雙模渲染器；實作四階邊線透明度（聚焦時非相關邊 0.025 <= 0.03）與模擬修補紅鏈轉松綠虛線（`5 4`）熄滅。
+- **技術細節**：完整實作左側 6 頁籤（Ghost Chains 依嚴重度排序、Minimal Fix Set 含 Greedy Set Cover 說明與一鍵勾選模擬、Bottlenecks、5×5 嚴重度×深度矩陣含 `UNKNOWN` / `UNREACHABLE`、Simulate 路徑切斷總覽與 `suggestedOverridesJson: null` 說明、嚴格白名單 `READONLY_QUERIES` 唯讀 Cypher 與前後 SHA-256 驗證）、右側證據抽屜與誠實 AI Payload 去敏預覽（不顯示未實作供應商）、原生 `<dialog>` Lockfile 匯入與 `⌘K` 搜尋、以及預設 EN / 一鍵繁中切換。
+- **驗證**：`npm run typecheck`、`npm run lint`、`npm run build`、`npm test`（13/13）全部通過；於真實 Chromium（1440×900 與 1280×720）驗證 0 外部請求、0 console error、0 pageerror、0 404，完成 Ghost Chain 聚焦（0.025）、勾選 `tar` + `axios` 模擬切斷 56/87 路徑（64.37%）、CVE 折疊展開、All Deps 切換、Import 彈窗與繁中唯讀 Cypher 查詢，並保留高解析驗證截圖。
+- **修改檔案**：
+  - `CHANGELOG.md`
+  - `DESIGN.md`
+  - `index.html`
+  - `src/main.tsx`
+  - `src/App.tsx`
+  - `src/styles/tokens.css`
+  - `src/styles/base.css`
+  - `src/styles/workbench.css`
+  - `src/i18n/en.ts`
+  - `src/i18n/zh-TW.ts`
+  - `src/i18n/index.tsx`
+  - `src/hooks/useCveBlastStore.ts`
+  - `src/hooks/useCanvasViewport.ts`
+  - `src/hooks/useHotkeys.ts`
+  - `src/components/icons/BlueprintIcons.tsx`
+  - `src/components/layout/WorkbenchShell.tsx`
+  - `src/components/layout/TopBar.tsx`
+  - `src/components/layout/HonestyModePopover.tsx`
+  - `src/components/topology/layeredDagLayout.ts`
+  - `src/components/topology/TopologyAtlasStage.tsx`
+  - `src/components/topology/LayeredSvgRenderer.tsx`
+  - `src/components/topology/LayeredCanvasRenderer.tsx`
+  - `src/components/topology/ColumnHeaderStrip.tsx`
+  - `src/components/topology/SimulationStatusBanner.tsx`
+  - `src/components/topology/TopologyLegendBar.tsx`
+  - `src/components/topology/TopologyControls.tsx`
+  - `src/components/topology/NodeHoverTooltip.tsx`
+  - `src/components/insights/LeftInsightDock.tsx`
+  - `src/components/insights/FactSummaryStrip.tsx`
+  - `src/components/insights/shared/SeverityBadge.tsx`
+  - `src/components/insights/shared/PanelStateView.tsx`
+  - `src/components/insights/shared/PathReportNotice.tsx`
+  - `src/components/insights/tabs/GhostChainsTab.tsx`
+  - `src/components/insights/tabs/MinimalFixTab.tsx`
+  - `src/components/insights/tabs/BottlenecksTab.tsx`
+  - `src/components/insights/tabs/SeverityMatrixTab.tsx`
+  - `src/components/insights/tabs/SimulateFixTab.tsx`
+  - `src/components/insights/tabs/ReadOnlyCypherTab.tsx`
+  - `src/components/evidence/RightEvidenceDrawer.tsx`
+  - `src/components/evidence/ProjectOverviewFinding.tsx`
+  - `src/components/evidence/PackageEvidenceView.tsx`
+  - `src/components/evidence/CveEvidenceView.tsx`
+  - `src/components/evidence/PathBreadcrumbList.tsx`
+  - `src/components/ai/AiAdvisorPanel.tsx`
+  - `src/components/import/LockfileImportDialog.tsx`
+  - `src/components/search/CommandSearchDialog.tsx`
+  - `docs/assets/cveblast-topology-atlas.png`
+  - `docs/evidence/ui-1280-overview.png`
+  - `docs/evidence/ui-1280-simulate.png`
+  - `docs/evidence/ui-1280-zh-cypher.png`
+  - `docs/evidence/ui-1440-focus.png`
+  - `docs/evidence/ui-1440-simulate.png`
+
+### 真實 npm 間接漏洞能在本機圖與 MCP 中重現
+- **現象與目標**：原先沒有可重現的 npm／OSV 來源、持久化圖、有限漏洞鏈分析與前端合約，無法區分真實漏洞證據和升級模擬。
+- **技術細節**：新增 npm v2/v3 安裝位置解析與大小／深度／危險鍵限制，以真實 querybatch＋官方 GET 保存原始快照與 SHA-256；建立 Relate 1.6.0 Native .rl、獨立 WASM OPFS、六分析、七個 stdio MCP 工具與唯一 API 合約。
+- **技術細節**：Greedy set cover 明示非全域最優、what-if 只模擬路徑切斷；Cypher 精確白名單與 readOnly=true；本機 Host／Origin／body 限制，瀏覽器快照保存 OPFS 並支援斷網重載與匯入。修補 Zod advisory 對應的輸入驗證依賴並記錄實測證據。
+- **驗證**：typecheck、lint、build、13 個測試、CLI／Python 重開、MCP 七工具、WASM OPFS 真離線測試通過；完整 UI 操作與視覺仍由原 UI 工作者驗收，正式 UI 檔案不在本次提交。
+- **技術細節**：使用 .gitattributes 固定文字 LF，原始 OSV 回應與 .rl 保留精確位元組，避免 Windows checkout 改寫來源 hash。
+- **修改檔案**：
+  - `.gitattributes`
+  - `.gitignore`
+  - `CHANGELOG.md`
+  - `data/cveblast-demo.rl`
+  - `docs/api-contract.md`
+  - `docs/evidence/app.json`
+  - `docs/evidence/app.png`
+  - `docs/evidence/browser.json`
+  - `docs/evidence/cli-packages.json`
+  - `docs/evidence/cli-traversal.json`
+  - `docs/evidence/cli-version.txt`
+  - `docs/evidence/core.json`
+  - `docs/evidence/core-files.txt`
+  - `docs/evidence/engine.png`
+  - `docs/evidence/mcp.json`
+  - `docs/evidence/npm-audit.json`
+  - `docs/evidence/python.json`
+  - `docs/evidence/relate-cli-sha256.txt`
+  - `docs/evidence/zod-advisory.json`
+  - `docs/plans/2026-12-09-core.md`
+  - `docs/verification.md`
+  - `engine.html`
+  - `eslint.config.js`
+  - `LICENSE`
+  - `package.json`
+  - `package-lock.json`
+  - `public/demo-graph.json`
+  - `public/favicon.svg`
+  - `public/osv-snapshot.json`
+  - `public/sw.js`
+  - `README.md`
+  - `sample-data/npm-project/package.json`
+  - `sample-data/npm-project/package-lock.json`
+  - `sample-data/osv-query-payloads.json`
+  - `sample-data/osv-raw/000.json`
+  - `sample-data/osv-raw/001.json`
+  - `sample-data/osv-raw/002.json`
+  - `sample-data/osv-raw/003.json`
+  - `sample-data/osv-raw/004.json`
+  - `sample-data/osv-raw/005.json`
+  - `sample-data/osv-raw/006.json`
+  - `sample-data/osv-raw/007.json`
+  - `sample-data/osv-raw/008.json`
+  - `sample-data/osv-raw/009.json`
+  - `sample-data/osv-raw/010.json`
+  - `sample-data/osv-raw/011.json`
+  - `sample-data/osv-raw/012.json`
+  - `sample-data/osv-raw/013.json`
+  - `sample-data/osv-raw/014.json`
+  - `sample-data/osv-raw/015.json`
+  - `sample-data/osv-raw/016.json`
+  - `sample-data/osv-raw/017.json`
+  - `sample-data/osv-raw/018.json`
+  - `sample-data/osv-raw/019.json`
+  - `sample-data/osv-raw/020.json`
+  - `sample-data/osv-raw/021.json`
+  - `sample-data/osv-raw/022.json`
+  - `sample-data/osv-raw/023.json`
+  - `sample-data/osv-raw/024.json`
+  - `sample-data/osv-raw/025.json`
+  - `sample-data/osv-raw/026.json`
+  - `sample-data/osv-raw/027.json`
+  - `sample-data/osv-raw/028.json`
+  - `sample-data/osv-raw/029.json`
+  - `sample-data/osv-raw/030.json`
+  - `sample-data/osv-raw/031.json`
+  - `sample-data/osv-raw/032.json`
+  - `sample-data/osv-raw/033.json`
+  - `sample-data/osv-raw/034.json`
+  - `sample-data/osv-raw/035.json`
+  - `sample-data/osv-raw/036.json`
+  - `sample-data/osv-raw/037.json`
+  - `sample-data/osv-raw/038.json`
+  - `sample-data/osv-raw/039.json`
+  - `sample-data/osv-raw/040.json`
+  - `sample-data/osv-raw/041.json`
+  - `sample-data/osv-raw/042.json`
+  - `sample-data/osv-raw/043.json`
+  - `sample-data/osv-raw/044.json`
+  - `sample-data/osv-raw/045.json`
+  - `sample-data/osv-raw/046.json`
+  - `sample-data/osv-raw/047.json`
+  - `sample-data/osv-raw/048.json`
+  - `sample-data/osv-raw/049.json`
+  - `sample-data/osv-raw/050.json`
+  - `sample-data/osv-raw/051.json`
+  - `sample-data/osv-raw/052.json`
+  - `sample-data/osv-raw/053.json`
+  - `sample-data/osv-raw/054.json`
+  - `sample-data/osv-raw/055.json`
+  - `sample-data/osv-raw/056.json`
+  - `sample-data/osv-raw/057.json`
+  - `sample-data/osv-raw/058.json`
+  - `sample-data/osv-raw/059.json`
+  - `sample-data/osv-raw/060.json`
+  - `sample-data/osv-raw/061.json`
+  - `sample-data/osv-raw/062.json`
+  - `sample-data/osv-raw/063.json`
+  - `sample-data/osv-raw/064.json`
+  - `sample-data/osv-raw/065.json`
+  - `sample-data/osv-raw/066.json`
+  - `sample-data/osv-raw/067.json`
+  - `sample-data/osv-raw/068.json`
+  - `sample-data/osv-raw/069.json`
+  - `sample-data/osv-raw/070.json`
+  - `sample-data/osv-raw/071.json`
+  - `sample-data/osv-raw/072.json`
+  - `sample-data/osv-raw/073.json`
+  - `sample-data/osv-raw/074.json`
+  - `sample-data/osv-raw/075.json`
+  - `sample-data/osv-raw/076.json`
+  - `sample-data/osv-raw/077.json`
+  - `sample-data/osv-raw/078.json`
+  - `sample-data/osv-raw/079.json`
+  - `sample-data/osv-raw/080.json`
+  - `sample-data/osv-raw/081.json`
+  - `sample-data/osv-raw/082.json`
+  - `sample-data/osv-snapshot.json`
+  - `sample-data/real-lockfile-sample.json`
+  - `sample-data/real-lockfile-v2-sample.json`
+  - `sample-data/sources.json`
+  - `scripts/build-demo.ts`
+  - `scripts/collect-evidence.ts`
+  - `scripts/fetch-demo.ts`
+  - `scripts/verify-browser.ts`
+  - `scripts/verify-mcp.ts`
+  - `scripts/verify-python.py`
+  - `server/graph.ts`
+  - `server/http.ts`
+  - `server/mcp.ts`
+  - `server/osv.ts`
+  - `server/runtime.ts`
+  - `shared/analysis.ts`
+  - `shared/contracts.ts`
+  - `shared/graphStore.ts`
+  - `shared/operations.ts`
+  - `shared/parser.ts`
+  - `shared/queries.ts`
+  - `shared/snapshot.ts`
+  - `src/engine.ts`
+  - `src/services/browserGraphClient.ts`
+  - `src/services/graphClient.ts`
+  - `src/workers/graph.worker.ts`
+  - `tests/core.test.ts`
+  - `tsconfig.json`
+  - `vite.config.ts`

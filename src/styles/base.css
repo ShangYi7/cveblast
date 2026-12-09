@@ -1,0 +1,110 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--cb-ground);
+  color: var(--cb-ink);
+  font-family: var(--cb-font-sans);
+  font-size: var(--cb-fs-body);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow: hidden;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+code,
+pre,
+.cb-mono {
+  font-family: var(--cb-font-mono);
+}
+
+.cb-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--cb-blue);
+  outline-offset: 2px;
+}
+
+/* Native <dialog> floating surface */
+dialog.cb-dialog {
+  padding: 0;
+  border: 1px solid var(--cb-border);
+  border-radius: var(--cb-radius-lg);
+  background: var(--cb-surface);
+  color: var(--cb-ink);
+  box-shadow: var(--cb-shadow-float);
+  max-width: min(680px, calc(100vw - 32px));
+  width: 100%;
+  max-height: min(86vh, 780px);
+  overflow: hidden;
+}
+
+dialog.cb-dialog::backdrop {
+  background: rgba(21, 23, 26, 0.36);
+}
+
+dialog.cb-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Custom quiet scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--cb-control) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: var(--cb-control);
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

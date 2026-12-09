@@ -1,0 +1,1 @@
+{"columns":["vulnerable_two_hop_edges"],"columnTypes":["INTEGER"],"rows":[{"vulnerable_two_hop_edges":19}],"truncated":false,"notifications":[],"timings":{"elapsed_ms":2.1988,"parse_ms":0.6099,"plan_ms":0.5065,"execute_ms":1.0118,"lex_parse_ms":0.14229999999999998,"rewrite_ms":0.028,"lower_ms":0.31629999999999997,"result_generation_ms":0.0046},"planCache":"miss"}

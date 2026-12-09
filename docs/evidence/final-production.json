@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-09",
+  "node": "v24.21.0",
+  "npm": "11.5.2",
+  "command": "npm start",
+  "initialPort8787Free": true,
+  "httpStatus": 200,
+  "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; worker-src 'self' blob:",
+  "listenerAddress": "127.0.0.1",
+  "ownServerPid": 14136,
+  "stoppedVia": "own npm start session Ctrl+C",
+  "port8787Released": true
+}
