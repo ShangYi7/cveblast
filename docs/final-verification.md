@@ -8,7 +8,7 @@
 - M2：分析 API 的 SIMULATION_NOTICE 使用英文，React 兩頁籤讀取既有 EN／繁中字典；語系切換不改動模擬選取。MCP 七個工具說明皆改為英文，沒有更改工具權限或輸入合約。
 - L1：原 Python 使用者絕對路徑改為 python；掃描全部 docs 未發現本機使用者目錄的絕對路徑。文件中的 Python 安裝命令本次未執行，本機未提供裸 python 命令；文件沿用一般 Python 環境的標準命令。
 - 正式入口：npm start 執行 node --import tsx server/start.ts，設定 production 後才動態 import，明確呼叫 production 模式並在 SIGINT／SIGTERM 關閉自己建立的服務。
-- 文件與素材：英文模板落為根 README，繁中版移至 docs/README.zh-TW.md 並修正相對連結；新增 Devpost／展示腳本與封面／架構圖，既有拓樸圖未修改。啟動統一 npm ci && npm run build && npm start，PowerShell 5.1 註明依序執行三條命令；CLI 遙測關閉統一 relate telemetry off。保留 https://github.com/ShangYi7/cveblast 與 <VIDEO_URL>。
+- 文件與素材：英文模板落為根 README，繁中版移至 docs/README.zh-TW.md 並修正相對連結；新增 Devpost／展示腳本與封面／架構圖，既有拓樸圖未修改。啟動統一 npm ci && npm run build && npm start，PowerShell 5.1 註明依序執行三條命令；CLI 遙測關閉統一 relate telemetry off。專案網址為 https://github.com/ShangYi7/cveblast；影片發布後補入[正式 MP4](https://github.com/ShangYi7/cveblast/releases/download/v1.0.0-hackathon/cveblast-demo.mp4) 與 [Release／英文字幕](https://github.com/ShangYi7/cveblast/releases/tag/v1.0.0-hackathon)。
 
 ## 自動檢查與時間
 

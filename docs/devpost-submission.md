@@ -3,7 +3,7 @@
 > Drafting notes (Traditional Chinese, delete before pasting):
 > - 評審名單只有代號（jexp / Oskar / William / Yaru / ABK / Jennifer / Stephen / Kate）。除了 jexp 是 Relate 官方 ideas repo 的作者，其他人的背景我沒有查證，所以下面不點名，只照評分標準和「Neo4j 圖資料庫的人會想看什麼」寫：多跳關係、可以自己打開的 `.rl`、能直接貼上執行的 Cypher、誠實邊界。
 > - 數字全部來自 docs/verification.md 與我 2026-12-09 用 Relate CLI 唯讀重查 `data/cveblast-demo.rl` 的結果。
-> - 專案網址已填入 `https://github.com/ShangYi7/cveblast`；`<VIDEO_URL>` 待補。
+> - 專案網址已填入 `https://github.com/ShangYi7/cveblast`；展示影片與英文字幕已發布至 [GitHub Release](https://github.com/ShangYi7/cveblast/releases/tag/v1.0.0-hackathon)。
 
 ## Project name
 
@@ -116,7 +116,8 @@ The code was written with AI coding agents (OpenAI Codex, Google Antigravity, An
 ## Links
 
 - GitHub: `https://github.com/ShangYi7/cveblast`
-- Video: `<VIDEO_URL>`
+- Video: [Download MP4](https://github.com/ShangYi7/cveblast/releases/download/v1.0.0-hackathon/cveblast-demo.mp4)
+- Release and English subtitles: [Hackathon demo](https://github.com/ShangYi7/cveblast/releases/tag/v1.0.0-hackathon)
 
 ---
 
@@ -133,10 +134,11 @@ The code was written with AI coding agents (OpenAI Codex, Google Antigravity, An
 - [ ] 照 README 的 Setup 在乾淨資料夾重跑一次 `npm ci && npm run build && npm start` → 開 8787
 
 **影片**
-- [ ] 95–110 秒（上限 2 分鐘），上傳 YouTube 或 Vimeo，公開或不公開連結皆可，免登入可看
+- [ ] 95–110 秒（上限 2 分鐘），確認 Devpost 接受目前的 GitHub Release 影片網址；若要求 YouTube 或 Vimeo，需另行上傳
+- [x] GitHub Release 的 MP4 與英文 SRT 可匿名下載，HTTP 200，下載內容 SHA-256 與來源一致
 - [ ] 畫面內出現：`.rl` 檔、CLI 查詢、MCP 呼叫、離線 0 Outbound 標示
 - [ ] 背景音樂與素材有授權
-- [ ] `<VIDEO_URL>` 已填入 README 與 Devpost
+- [x] 正式 MP4 與 Release 網址已填入 README 與本份 Devpost 草稿
 
 **Devpost 表單**
 - [ ] Tagline、Project Story 七段、Built with 標籤

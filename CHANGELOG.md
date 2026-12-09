@@ -1,6 +1,16 @@
 # Changelog
 
 ## 更新日期: 2026-12-09
+### 參賽文件可直接下載展示影片與英文字幕
+- **現象與目標**：README、Devpost 草稿與驗證文件仍保留影片網址佔位符，評審無法從文件取得展示影片。
+- **技術細節**：公開發布 `v1.0.0-hackathon` Release，tag 固定指向 `8f6db8e7d0a0686bf5e17d7c0296cad4b98617db`，上傳 `cveblast-demo.mp4` 與 `cveblast-demo_en.srt`；文件填入正式 MP4 與 Release 連結，Devpost 清單保留影片長度與平台接受條件的待確認項目。
+- **驗證範圍**：以不含 Authorization、Cookie 或登入憑證的匿名 HTTP GET 下載兩個資產，最終皆為 HTTP 200，SHA-256 分別為 `a07e07e4062e472dd52af350aa9f9e8b83c7a8ec5879b243bf15ef1c522050fa` 與 `5ff47fff55bc37e74050eaec0cc3bba31edba111a64cbc71792f31a5eab6c664`，完全符合來源；檢查文件 diff 與連結。本次僅修改文件，程式版號不變，未重跑程式測試或瀏覽器播放驗收，未送出 Devpost 表單。
+- **修改檔案**：
+  - `CHANGELOG.md`
+  - `README.md`
+  - `docs/devpost-submission.md`
+  - `docs/final-verification.md`
+
 ### 參賽文件提供公開專案網址，公開歷史不再包含本機路徑
 - **現象與目標**：參賽文件原本使用專案網址佔位符，舊提交仍含本機使用者路徑，直接推送會一併公開舊內容。
 - **技術細節**：以目前已驗證的程式與資產建立不含父提交的公開快照，原始歷史另存本機備份分支且不推送；填入 README、繁中說明、Devpost、展示腳本與既有驗證文件的公開網址，保留影片網址佔位符。
