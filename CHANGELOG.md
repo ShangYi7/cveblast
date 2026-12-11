@@ -1,5 +1,15 @@
 # Changelog
 
+## 更新日期: 2026-12-11
+### 參賽文件可直接在 YouTube 觀看展示影片
+- **現象與目標**：README 與 Devpost 草稿僅提供 MP4 下載，缺少正式 YouTube 觀看連結。
+- **技術細節**：將兩份文件的主要影片連結設為 `https://youtu.be/_zqbTf9EAGg`，保留原 `v1.0.0-hackathon` Release 與 MP4 下載網址作離線備份；同步更新 Devpost 草稿備註與影片清單，保留平台接受條件與片長的待確認項目。`docs/README.zh-TW.md` 沒有影片段落，維持原文。
+- **驗證範圍**：檢查文件 diff、`git diff --check` 與三個正式網址；YouTube oEmbed 回傳影片標題 `cveblast demo`，GitHub 唯讀 API 確認原 Release 的 MP4 與英文字幕資產仍存在。本次僅修改文件，版號不變，未跑建置、程式測試、瀏覽器播放驗收或 Devpost 表單驗收，未部署或新增 PR。
+- **修改檔案**：
+  - `CHANGELOG.md`
+  - `README.md`
+  - `docs/devpost-submission.md`
+
 ## 更新日期: 2026-12-09
 ### 參賽文件可直接下載展示影片與英文字幕
 - **現象與目標**：README、Devpost 草稿與驗證文件仍保留影片網址佔位符，評審無法從文件取得展示影片。

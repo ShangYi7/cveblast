@@ -7,7 +7,7 @@ Drop a real `package-lock.json` into a single-file Relate graph, see which trans
 ![CVEBlast cover](docs/assets/cveblast-devpost-cover.png)
 
 - Repository: `https://github.com/ShangYi7/cveblast`
-- Demo video (under 2 minutes): [Download MP4](https://github.com/ShangYi7/cveblast/releases/download/v1.0.0-hackathon/cveblast-demo.mp4)
+- Demo video (under 2 minutes): [YouTube](https://youtu.be/_zqbTf9EAGg)（離線備份：[Download MP4](https://github.com/ShangYi7/cveblast/releases/download/v1.0.0-hackathon/cveblast-demo.mp4)）
 - Demo release and English subtitles: [Hackathon demo](https://github.com/ShangYi7/cveblast/releases/tag/v1.0.0-hackathon)
 - License: MIT. Relate itself is Apache-2.0.
 
